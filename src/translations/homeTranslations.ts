@@ -30,8 +30,8 @@ export const homeTranslations = {
         },
 
         experienceSection: {
-            imageAlt: "Project overview in the Efiwatt internal app, showing the phases from kickoff to legalization",
-            imageNote: "Internal app. Client data removed from the screenshot.",
+            imageAlt: "Obras list in the Efiwatt internal app, showing each installation's current phase, permit gates and next task",
+            imageNote: "Internal app. Client data replaced with sample values.",
 
             jobs: [
                 {
@@ -217,8 +217,8 @@ export const homeTranslations = {
         },
 
         experienceSection: {
-            imageAlt: "Vista de una obra en la aplicación interna de Efiwatt, con las fases desde el arranque hasta la legalización",
-            imageNote: "Aplicación interna. Captura sin datos de clientes.",
+            imageAlt: "Listado de obras en la aplicación interna de Efiwatt, con la fase de cada instalación, sus puertas y la siguiente tarea",
+            imageNote: "Aplicación interna. Datos de clientes sustituidos por valores de ejemplo.",
 
             jobs: [
                 {
