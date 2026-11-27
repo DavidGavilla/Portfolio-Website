@@ -29,6 +29,26 @@ export const homeTranslations = {
             ],
         },
 
+        experienceSection: {
+            imageAlt: "Project overview in the Efiwatt internal app, showing the phases from kickoff to legalization",
+            imageNote: "Internal app. Client data removed from the screenshot.",
+
+            jobs: [
+                {
+                    role: "Full Stack Software Developer",
+                    company: "Efiwatt",
+                    companyDescription: "Solar panel installation company",
+                    description:
+                        "Developed, front end and back end, the company's internal application that manages all of its documentation and official administrative procedures.",
+                    highlights: [
+                        "Generates and organizes the documents for every solar installation from a single place.",
+                        "Handles official procedures with public administrations, such as submitting the paperwork to the town hall to legalize an installation work (building permits and licences).",
+                        "Replaced manual, repetitive paperwork with a centralized and traceable workflow.",
+                    ],
+                },
+            ],
+        },
+
         skillsSection: {
             titleFirst: "My",
             titleHighlight: "Skills",
@@ -60,8 +80,10 @@ export const homeTranslations = {
         },
 
         projectsSection: {
-            titleFirst: "My",
+            titleFirst: "Experience &",
             titleHighlight: "Projects",
+            professionalTitle: "Professional work",
+            personalTitle: "Personal projects",
 
             botHub: {
                 title: "BotHub Intelligence",
@@ -78,18 +100,48 @@ export const homeTranslations = {
                 ],
             },
 
-            comingSoon: {
-                title: "Coming Soon",
+            personalDescription:
+                "Website proposals I designed and built for local businesses in Palma de Mallorca. They are concepts, not the businesses' official websites.",
+            repoLabel: "View code on GitHub",
 
-                description:
-                    "More full-stack projects will be added soon, including AI tools, dashboards and practical web applications.",
-
-                techStack: [
-                    "React",
-                    "Django",
-                    "MySQL",
-                ],
-            },
+            personal: [
+                {
+                    title: "Premium Tattoo",
+                    tag: "Concept proposal",
+                    description:
+                        "Bilingual (ES/EN) website proposal for a tattoo studio in Palma. Artist portfolios with filterable gallery and image lightbox, opening hours, reviews, FAQ and a guided consultation that prepares the client's tattoo request to send through Instagram.",
+                    techStack: ["TypeScript", "Vite", "CSS", "Playwright"],
+                    repo: "https://github.com/DavidGavilla/PremiumTattooWebPagePalma",
+                    image: "premium-tattoo",
+                },
+                {
+                    title: "Kiara Beauty",
+                    tag: "Concept proposal",
+                    description:
+                        "Bilingual website proposal for a beauty salon in Palma. Services and price list.",
+                    techStack: ["TypeScript", "Vite", "CSS", "Playwright"],
+                    repo: "https://github.com/DavidGavilla/KiaraBeutyWeb",
+                    image: "kiara-beauty",
+                },
+                {
+                    title: "GAIA Tattoo Studio",
+                    tag: "Concept proposal",
+                    description:
+                        "Static bilingual website proposal for a tattoo studio in Palma's old town, built around an artwork gallery. SEO ready: canonical URLs and hreflang.",
+                    techStack: ["TypeScript", "Vite", "CSS", "Python"],
+                    repo: "https://github.com/DavidGavilla/GaiaTattooWebSite",
+                    image: "gaia-tattoo",
+                },
+                {
+                    title: "MAGÍ Coffee Bar",
+                    tag: "Concept proposal",
+                    description:
+                        "Bilingual website proposal for a coffee bar with a Mediterranean editorial design. Includes the full menu with prices, opening hours, location and legal pages.",
+                    techStack: ["TypeScript", "Vite", "CSS", "Python"],
+                    repo: "https://github.com/DavidGavilla/MagiCoffeWebSite",
+                    image: "magi-coffee",
+                },
+            ],
         },
 
         resumeSection: {
@@ -164,6 +216,26 @@ export const homeTranslations = {
             ],
         },
 
+        experienceSection: {
+            imageAlt: "Vista de una obra en la aplicación interna de Efiwatt, con las fases desde el arranque hasta la legalización",
+            imageNote: "Aplicación interna. Captura sin datos de clientes.",
+
+            jobs: [
+                {
+                    role: "Desarrollador de Software Full Stack",
+                    company: "Efiwatt",
+                    companyDescription: "Empresa instaladora de placas solares",
+                    description:
+                        "Desarrollé, tanto el frontend como el backend, la aplicación interna de la empresa que gestiona toda su documentación y sus trámites oficiales.",
+                    highlights: [
+                        "Genera y organiza desde un único sitio los documentos de cada instalación solar.",
+                        "Gestiona los trámites con las administraciones públicas, como el envío de la documentación al ayuntamiento para legalizar una obra (licencias y permisos).",
+                        "Sustituyó el papeleo manual y repetitivo por un flujo de trabajo centralizado y trazable.",
+                    ],
+                },
+            ],
+        },
+
         skillsSection: {
             titleFirst: "Mis",
             titleHighlight: "Habilidades",
@@ -195,8 +267,10 @@ export const homeTranslations = {
         },
 
         projectsSection: {
-            titleFirst: "Mis",
+            titleFirst: "Experiencia y",
             titleHighlight: "Proyectos",
+            professionalTitle: "Experiencia profesional",
+            personalTitle: "Proyectos personales",
 
             botHub: {
                 title: "BotHub Intelligence",
@@ -213,18 +287,48 @@ export const homeTranslations = {
                 ],
             },
 
-            comingSoon: {
-                title: "Próximamente",
+            personalDescription:
+                "Propuestas de web que he diseñado y desarrollado para negocios locales de Palma de Mallorca. Son conceptos, no las webs oficiales de los negocios.",
+            repoLabel: "Ver código en GitHub",
 
-                description:
-                    "Pronto añadiré más proyectos full stack, incluyendo herramientas de IA, dashboards y aplicaciones web prácticas.",
-
-                techStack: [
-                    "React",
-                    "Django",
-                    "MySQL",
-                ],
-            },
+            personal: [
+                {
+                    title: "Premium Tattoo",
+                    tag: "Propuesta de diseño",
+                    description:
+                        "Propuesta de web bilingüe (ES/EN) para un estudio de tatuajes de Palma. Portfolios de los artistas con galería filtrable y ampliación de imágenes, horario, reseñas, FAQ y una consulta guiada que prepara la solicitud del cliente para enviarla por Instagram.",
+                    techStack: ["TypeScript", "Vite", "CSS", "Playwright"],
+                    repo: "https://github.com/DavidGavilla/PremiumTattooWebPagePalma",
+                    image: "premium-tattoo",
+                },
+                {
+                    title: "Kiara Beauty",
+                    tag: "Propuesta de diseño",
+                    description:
+                        "Propuesta de web bilingüe para un centro de estética de Palma. Servicios y precios.",
+                    techStack: ["TypeScript", "Vite", "CSS", "Playwright"],
+                    repo: "https://github.com/DavidGavilla/KiaraBeutyWeb",
+                    image: "kiara-beauty",
+                },
+                {
+                    title: "GAIA Tattoo Studio",
+                    tag: "Propuesta de diseño",
+                    description:
+                        "Propuesta de web estática y bilingüe para un estudio de tatuajes del casco antiguo de Palma, centrada en la galería de trabajos. Preparada para SEO: URLs canónicas y hreflang.",
+                    techStack: ["TypeScript", "Vite", "CSS", "Python"],
+                    repo: "https://github.com/DavidGavilla/GaiaTattooWebSite",
+                    image: "gaia-tattoo",
+                },
+                {
+                    title: "MAGÍ Coffee Bar",
+                    tag: "Propuesta de diseño",
+                    description:
+                        "Propuesta de web bilingüe para una cafetería con un diseño editorial mediterráneo. Incluye la carta completa con precios, horario, ubicación y páginas legales.",
+                    techStack: ["TypeScript", "Vite", "CSS", "Python"],
+                    repo: "https://github.com/DavidGavilla/MagiCoffeWebSite",
+                    image: "magi-coffee",
+                },
+            ],
         },
 
         resumeSection: {

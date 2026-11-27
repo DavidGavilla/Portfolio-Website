@@ -6,6 +6,22 @@ import "./HomePage.css";
 import { useLanguage } from "../context/languageContext";
 import { homeTranslations } from "../translations/homeTranslations";
 import resumePDF from "../media/Developer_Resume.pdf";
+import efiwattApp from "../media/projects/efiwatt-app.webp";
+import premiumTattoo from "../media/projects/premium-tattoo.webp";
+import premiumTattooMobile from "../media/projects/premium-tattoo-mobile.webp";
+import kiaraBeauty from "../media/projects/kiara-beauty.webp";
+import kiaraBeautyMobile from "../media/projects/kiara-beauty-mobile.webp";
+import gaiaTattoo from "../media/projects/gaia-tattoo.webp";
+import gaiaTattooMobile from "../media/projects/gaia-tattoo-mobile.webp";
+import magiCoffee from "../media/projects/magi-coffee.webp";
+import magiCoffeeMobile from "../media/projects/magi-coffee-mobile.webp";
+
+const projectImages: Record<string, { desktop: string; mobile: string }> = {
+    "premium-tattoo": { desktop: premiumTattoo, mobile: premiumTattooMobile },
+    "kiara-beauty": { desktop: kiaraBeauty, mobile: kiaraBeautyMobile },
+    "gaia-tattoo": { desktop: gaiaTattoo, mobile: gaiaTattooMobile },
+    "magi-coffee": { desktop: magiCoffee, mobile: magiCoffeeMobile },
+};
 
 const HomePage: React.FC = () => {
     const { language } = useLanguage();
@@ -55,6 +71,133 @@ const HomePage: React.FC = () => {
                 </div>
             </section>
 
+            {/* Experience & Projects Section */}
+            <section id="projects" className="work-section">
+                <div className="section-heading">
+                    <h2 className="skills-title">
+                        <span>{t.projectsSection.titleFirst}</span>
+                        <strong>{t.projectsSection.titleHighlight}</strong>
+                    </h2>
+
+                    <hr className="line-after-title" />
+                </div>
+
+                <h3 className="work-group-title">{t.projectsSection.professionalTitle}</h3>
+
+                <div className="case-list">
+                    {t.experienceSection.jobs.map((job) => (
+                        <article className="case" key={job.company}>
+                            <div className="case-text">
+                                <p className="case-meta">
+                                    <strong>{job.company}</strong>, {job.companyDescription.toLowerCase()}
+                                </p>
+                                <h4 className="case-title">{job.role}</h4>
+                                <p className="case-description">{job.description}</p>
+
+                                <ul className="case-highlights">
+                                    {job.highlights.map((item) => (
+                                        <li key={item}>{item}</li>
+                                    ))}
+                                </ul>
+                            </div>
+
+                            <figure className="case-media">
+                                <div className="browser-frame">
+                                    <div className="browser-bar" aria-hidden="true">
+                                        <i></i><i></i><i></i>
+                                    </div>
+                                    <img
+                                        src={efiwattApp}
+                                        alt={t.experienceSection.imageAlt}
+                                        loading="lazy"
+                                    />
+                                </div>
+                                <figcaption>{t.experienceSection.imageNote}</figcaption>
+                            </figure>
+                        </article>
+                    ))}
+
+                    <article className="case case-reverse">
+                        <div className="case-text">
+                            <h4 className="case-title">{t.projectsSection.botHub.title}</h4>
+                            <p className="case-description">{t.projectsSection.botHub.description}</p>
+
+                            <div className="project-tech-stack">
+                                {t.projectsSection.botHub.techStack.map((tech) => (
+                                    <span className="project-tech" key={tech}>
+                                        {tech}
+                                    </span>
+                                ))}
+                            </div>
+                        </div>
+
+                        <figure className="case-media">
+                            <div className="browser-frame">
+                                <div className="browser-bar" aria-hidden="true">
+                                    <i></i><i></i><i></i>
+                                </div>
+                                <img
+                                    src={SonEspasesBotHub}
+                                    alt={t.projectsSection.botHub.title}
+                                    loading="lazy"
+                                />
+                            </div>
+                        </figure>
+                    </article>
+                </div>
+
+                <div className="work-group-heading">
+                    <h3 className="work-group-title">{t.projectsSection.personalTitle}</h3>
+                    <p className="work-group-description">
+                        {t.projectsSection.personalDescription}
+                    </p>
+                </div>
+
+                <div className="showcase-grid">
+                    {t.projectsSection.personal.map((project) => (
+                        <article className="showcase" key={project.repo}>
+                            <div className="showcase-media">
+                                <img
+                                    className="showcase-desktop"
+                                    src={projectImages[project.image].desktop}
+                                    alt={project.title}
+                                    loading="lazy"
+                                />
+                                <img
+                                    className="showcase-phone"
+                                    src={projectImages[project.image].mobile}
+                                    alt=""
+                                    loading="lazy"
+                                />
+                            </div>
+
+                            <div className="showcase-body">
+                                <span className="project-tag">{project.tag}</span>
+                                <h4 className="case-title">{project.title}</h4>
+                                <p className="case-description">{project.description}</p>
+
+                                <div className="project-tech-stack">
+                                    {project.techStack.map((tech) => (
+                                        <span className="project-tech" key={tech}>
+                                            {tech}
+                                        </span>
+                                    ))}
+                                </div>
+
+                                <a
+                                    href={project.repo}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="project-link"
+                                >
+                                    {t.projectsSection.repoLabel}
+                                </a>
+                            </div>
+                        </article>
+                    ))}
+                </div>
+            </section>
+
             {/* Skills Section */}
             <section id="skills" className="skills-container">
                 <div className="section-heading">
@@ -84,66 +227,6 @@ const HomePage: React.FC = () => {
                             </div>
                         </div>
                     ))}
-                </div>
-            </section>
-
-            {/* Projects Section */}
-            <section id="projects" className="project-container">
-                <h2 className="skills-title">
-                    <span>{t.projectsSection.titleFirst}</span>
-                    <strong>{t.projectsSection.titleHighlight}</strong>
-                </h2>
-
-                <hr className="line-after-title" />
-
-                <div className="projects-grid">
-                    <div className="project-card">
-                        <div className="project-image-wrapper">
-                            <img
-                                className="project-image"
-                                src={SonEspasesBotHub}
-                                alt={t.projectsSection.botHub.title}
-                            />
-                        </div>
-
-                        <div className="project-content">
-                            <h2 className="project-card-title">
-                                {t.projectsSection.botHub.title}
-                            </h2>
-
-                            <p className="project-description">
-                                {t.projectsSection.botHub.description}
-                            </p>
-
-                            <div className="project-tech-stack">
-                                {t.projectsSection.botHub.techStack.map((tech) => (
-                                    <span className="project-tech" key={tech}>
-                                        {tech}
-                                    </span>
-                                ))}
-                            </div>
-                        </div>
-                    </div>
-
-                    <div className="project-card">
-                        <div className="project-content">
-                            <h2 className="project-card-title">
-                                {t.projectsSection.comingSoon.title}
-                            </h2>
-
-                            <p className="project-description">
-                                {t.projectsSection.comingSoon.description}
-                            </p>
-
-                            <div className="project-tech-stack">
-                                {t.projectsSection.comingSoon.techStack.map((tech) => (
-                                    <span className="project-tech" key={tech}>
-                                        {tech}
-                                    </span>
-                                ))}
-                            </div>
-                        </div>
-                    </div>
                 </div>
             </section>
 
